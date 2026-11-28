@@ -432,13 +432,14 @@ const productos = [
     },
     {
         id: 34,
-        titulo: "Llavero de silueta animada",
+        titulo: "Llavero de animación y videojuegos (silueta o calado)",
         precioUnidad: 3.50,
         precioPack: " ",
-        descripcion: "Presenta la silueta de personajes clásicos del cine de animación y los videojuegos. Un accesorio ligero, resistente y perfecto para lucir tus aficiones o hacer un regalo original.",
+        descripcion: "Llaveros en madera MDF cortados a láser inspirados en personajes clásicos de animación, anime y videojuegos, tanto en silueta como en diseño circular calado. Ligeros, resistentes y listos para llaves o mochilas. Incluyen anilla y cadena metálica para colgar (el expositor de la imagen es de muestra).",
         material: "MDF",
         tematica: ["llaveros", "friki"],
         imagenes: [
+            "img/llaveroDragonOtaku.jpeg",
             "img/llaveroimagen.jpg"
         ]
     },
