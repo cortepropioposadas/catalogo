@@ -160,7 +160,9 @@ const productos = [
         descripcion: "Con efecto 3D. Tu nombre destacado en relieve sobre una base sólida. El tamaño aproximado es de 4,5 cm de largo, aunque variará ligeramente dependiendo de la cantidad de letras del nombre elegido.",
         material: "MDF",
         tematica: ["llaveros"],
-        imagen:  "img/llaveronombrerelieve.jpg" 
+        imagenes: [
+            "img/llaveronombrerelieve.jpg" 
+        ]
     },
     {
         id: 15,
@@ -216,7 +218,9 @@ const productos = [
         descripcion: "Llavero circular de madera con grabado láser detallado de temática religiosa. Un detalle ideal para cofrades, hermandades o como recuerdo especial. Tamaño aproximado: 5 cm de diámetro.",
         material: "MDF",
         tematica: ["llaveros", "semana santa"],
-        imagen:  "img/llaverosemanasanta.jpg",
+        imagenes: [
+            "img/llaverosemanasanta.jpg"
+        ]
     },
     {
         id: 19,
@@ -239,7 +243,9 @@ const productos = [
         descripcion: "El detalle perfecto para regalar a los profesores ('Seño', 'Profe', etc.) y agradecerles su labor durante el curso. Diseño elegante con copos de nieve y el nombre integrado en el interior. Tamaño: 9 cm de diámetro.",
         material: "MDF",
         tematica: ["profesores","navidad"],
-        imagen: "img/bolanavidadpersonalizada.jpg"
+        imagenes: [
+            "img/bolanavidadpersonalizada.jpg"
+        ]
     },
     {
         id: 21,
@@ -249,7 +255,7 @@ const productos = [
         descripcion: "Un detalle práctico y elegante, perfecto para bodas, comuniones, graduaciones o regalos para profesores. Graba el nombre, la fecha o una frase corta para hacerlo único.",
         material: "BAMBÚ, color de tinta sujeto a disponibilidad (habitualmente negro)",
         tematica: ["profesores", "eventos", "empresas"],
-         imagenes: [
+        imagenes: [
             "img/boligrafobautizo.jpg",
             "img/boligrafobautizo1.jpg",
             "img/boligrafocomunion1.jpg",
@@ -294,7 +300,9 @@ const productos = [
         descripcion: "Cuadro decorativo de madera con grabado láser personalizado. Un diseño emotivo ideal para representar la unión de tu familia. Incluye marco a elegir en color negro o blanco. Tamaño: 40x30 cm. Para más o menos miembros familiares consultar diseño.",
         material: "MDF",
         tematica: ["decoración"],
-        imagen:  "img/cuadro.jpg"
+        imagenes: [
+            "img/cuadro.jpg"
+        ]
     },
     {
         id: 25,
@@ -394,7 +402,7 @@ const productos = [
         precioUnidad: 25.00,
         precioPack: " ",
         descripcion: "Incluye mando a distancia para controlar los colores. Funciona mediante cable USB (incluido, sin cabezal) o con pilas (no incluidas). Base disponible en color negro o blanco según stock. ¿Quieres ir un paso más allá? Hacemos grabados 100% personalizados a partir de fotografías (consultar precio).",
-        material: "Metracrilato y base LED (RGB)",
+        material: "Metacrilato y base LED (RGB)",
         tematica: ["eventos", "decoración", "graduación"],
         imagenes: [
             "img/lampara1.jpg",
@@ -450,7 +458,7 @@ const productos = [
             "img/portafotograduacion.jpeg",
             "img/portafotograduacion1.jpeg",
             "img/portafotograduacion2.jpeg",
-            "img/portafotograduacion3.jpeg",
+            "img/portafotograduacion3.jpeg"
         ]
     },
     {
@@ -484,7 +492,7 @@ const productos = [
         id: 39,
         titulo: "Llavero cuadro cofrade",
         precioUnidad: 4.50,
-        precioPack: " +10 unidades -5%",
+        precioPack: "+10 unidades -5%",
         descripcion: "Incorpora un orificio superior, ideal para usar como llavero o colgante para el coche. Diseños disponibles: Cristo, Virgen y Nazareno. Tamaño: 6,5 cm de alto y 5 cm de ancho.",
         material: "MDF",
         tematica: ["semana santa", "llaveros"],
@@ -723,8 +731,8 @@ const productos = [
         titulo: "Pack bolas de Navidad diseños temáticos (4 o 6 uds.)",
         precioUnidad: 14.00,
         precioPack: "Pack 4 bolas: 14,00€ (3,50€/ud) | Pack 6 bolas: 20,00€ (3,33€/ud)",
-        descripcion: "Packs de adornos navideños cortados a láser para colgar en el árbol. Elige 4 o 6 diseños de nuestras colecciones temáticas preestablecidas (aprendiz de mago, perrito soñador, liga de superhéroes, aventura de juguetes, mundo de saltos, aventura galáctica, ángeles, belén de fe, ratoncitos...). Indícanos al hacer tu pedido si quieres el pack de 4 o de 6 unidades y qué diseños eliges.",
-        material: "MDF",
+        descripcion: "Packs de adornos navideños cortados a láser para colgar en el árbol. Elige 4 o 6 diseños de nuestras colecciones temáticas preestablecidas (aprendiz de mago, perrito soñador, liga de superhéroes, aventura de juguetes, mundo de saltos, aventura galáctica, ángeles, belén de fe, ratoncitos...). Importante: las imágenes mostradas corresponden a los vectores/diseños de referencia y no a la pieza terminada que recibirás. El precio indicado está basado en MDF; si deseas fabricarlas en MDF lacado en blanco o MDF negro, consulta la variación de precio correspondiente. Indícanos al hacer tu pedido si quieres el pack de 4 o de 6 unidades, el material y qué diseños eliges.",
+        material: "MDF (opcional MDF lacado en blanco o MDF negro)",
         tematica: ["decoración", "navidad", "packs"],
         imagenes: [
             "img/opcionBolas1.jpg",
@@ -769,3 +777,9 @@ const productos = [
     
     
 ];
+
+// === CONTROL DE IDs LIBRES ===
+// IDs disponibles para reutilizar en futuros productos sin alterar la numeración:
+// - ID 3  (abalorio mariposa agrupado en el ID 2)
+// - ID 11 (llavero evento circular agrupado en el ID 8)
+// Siguiente ID nuevo correlativo: 60
