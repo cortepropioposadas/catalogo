@@ -17,28 +17,16 @@ const productos = [
     },
     {
         id: 2,
-        titulo: "Abalorio cruz",
+        titulo: "Abalorios: cruz, mariposa y formas a medida",
         precioUnidad: 1.50,
         precioPack: " ",
-        descripcion: "Formas recortadas ideales para montar llaveros, pulseras o collares. Diseño personalizable: podemos fabricarlos en diferentes medidas y opciones de orificio. Tamaño aproximado: 3 cm.",
+        descripcion: "Formas recortadas ideales para montar llaveros, pulseras o collares. Diseño personalizable en diferentes medidas y opciones de orificio. Tamaño aproximado: 2,5 a 3 cm.",
         material: "MDF",
         tematica: ["llaveros", "abalorios", "eventos"],
         imagenes: [
+            "img/abaloriocruzmariposa.jpg",
             "img/abaloriocruz.jpg",
-            "img/abaloriocruzmariposa.jpg"
-        ]
-    },
-    {
-        id: 3,
-        titulo: "Abalorio mariposa",
-        precioUnidad: 1.50,
-        precioPack: " ",
-        descripcion: "Formas recortadas con delicado diseño de mariposa, ideales para montar llaveros, pulseras o collares. Totalmente personalizable: podemos fabricarlos en diferentes medidas y opciones de orificio. Tamaño aproximado: 3 cm de ancho por 2,5 cm de alto.",
-        material: "MDF",
-        tematica: ["llaveros", "abalorios"],
-        imagenes: [
-            "img/abaloriomariposa.jpg",
-            "img/abaloriocruzmariposa.jpg"
+            "img/abaloriomariposa.jpg"
         ]
     },
     {
@@ -63,7 +51,9 @@ const productos = [
         descripcion: "Imán de madera personalizado, ideal como detalle inolvidable para invitados. Incluye espacio tipo marco para la fotografía que elijas y grabado láser con el nombre y la fecha del evento. Altura: 9 cm.",
         material: "MDF",
         tematica: ["eventos"],
-        imagen: "img/imancomunion.jpg"
+        imagenes: [
+            "img/imancomunion.jpg"
+        ]
     },
     {
         id: 6,
@@ -73,7 +63,9 @@ const productos = [
         descripcion: "Letras corpóreas de madera totalmente personalizadas. Tú eliges la tipografía y las medidas. Ideales para mesas dulces, bodas, comuniones o decoración infantil. Precios de referencia: 15 cm de alto aprox. 17€/ud. | 25 cm de alto aprox. 21€/ud.",
         material: "MDF",
         tematica: ["eventos", "decoración"],
-        imagen: "img/letras.jpg"
+        imagenes: [
+            "img/letras.jpg"
+        ]
     },
     {
         id: 7,
@@ -83,18 +75,23 @@ const productos = [
         descripcion: "Llavero con diseño de silueta de caballo. Incluye cadenita metálica lista para colgar. Altura aproximada: 4 cm.",
         material: "MDF",
         tematica: ["llaveros"],
-        imagen: "img/llaverocaballo.jpg"
+        imagenes: [
+            "img/llaverocaballo.jpg"
+        ]
     },
     {
         id: 8,
-        titulo: "Llavero evento puzle",
+        titulo: "Llaveros para eventos formas (puzle y circular)",
         precioUnidad: 3.50,
         precioPack: "+10 unidades -5% y +20 unidades -10%",
-        descripcion: "Llavero en forma de pieza de puzle. Grabado láser 100% personalizable con el nombre, fecha, hora o lugar del evento. Un recuerdo original y a medida para tus invitados. Tamaño aproximado: 3,5 cm. Incluye cadenita metálica lista para colgar.",
+        descripcion: "Llavero en forma de pieza de puzle (aprox. 3,5 cm) o circular (aprox. 4,5 cm de diámetro), 100% personalizables mediante grabado láser con el nombre, fecha, hora o lugar del evento. Incluyen anilla y cadenita metálica listas para colgar.",
         material: "MDF",
         tematica: ["llaveros", "eventos"],
         imagenes: [
-            "img/llaverobautizo2.jpg"
+            "img/llaverobautizo2.jpg",
+            "img/llaverocomunion1.jpg",
+            "img/llaverocomunion2.jpg",
+            "img/llaveroscomunion3.jpg"
         ]
     },
     {
@@ -109,7 +106,7 @@ const productos = [
             "img/nombre.jpg",
             "img/nombre1.jpg",
             "img/nombre2.jpg",
-            "img/nombre3.jpg"
+            "img/nombre3.jpg",
         ]
     },
     {
@@ -123,20 +120,6 @@ const productos = [
         imagenes: [
             "img/llavaeroimagennombress1.jpg",
             "img/llaverohermandad.jpg"
-        ]
-    },
-    {
-        id: 11,
-        titulo: "Llavero evento circular",
-        precioUnidad: 3.50,
-        precioPack: "+10 unidades -5% y +20 unidades -10%",
-        descripcion: "Llavero circular de madera, 100% personalizable mediante grabado láser con el nombre, fecha, hora o lugar de la celebración. Un recuerdo elegante y a medida para tus invitados. El modelo de la imagen tiene un diámetro aproximado de 4,5 cm. Incluye cadenita metálica lista para colgar.",
-        material: "MDF",
-        tematica: ["llaveros", "eventos"],
-        imagenes: [
-            "img/llaverocomunion1.jpg",
-            "img/llaverocomunion2.jpg",
-            "img/llaveroscomunion3.jpg"
         ]
     },
     {
