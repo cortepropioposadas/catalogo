@@ -284,6 +284,7 @@ const productos = [
         tematica: ["llaveros", "eventos"],
         imagenes: [
             "img/llaveroAlbayMarioEnvuelto.jpg",
+            "img/llaveroEnvueltoAyMIndividual.jpg",
             "img/llaveroscaras.jpg",
             "img/llaveroscaras1.jpg",
             "img/llaverosretrato.jpg"
