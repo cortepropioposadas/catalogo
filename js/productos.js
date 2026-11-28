@@ -731,6 +731,43 @@ const productos = [
         imagenes: [
             "img/cuentaAtrasPapaNoel.jpeg"
         ]
+    },
+    {
+        id: 57,
+        titulo: "Pack bolas de Navidad diseños temáticos (4 o 6 uds.)",
+        precioUnidad: 14.00,
+        precioPack: "Pack 4 bolas: 14,00€ (3,50€/ud) | Pack 6 bolas: 20,00€ (3,33€/ud)",
+        descripcion: "Packs de adornos navideños cortados a láser para colgar en el árbol. Elige 4 o 6 diseños de nuestras colecciones temáticas preestablecidas (aprendiz de mago, perrito soñador, liga de superhéroes, aventura de juguetes, mundo de saltos, aventura galáctica, ángeles, belén de fe, ratoncitos...). Indícanos al hacer tu pedido si quieres el pack de 4 o de 6 unidades y qué diseños eliges.",
+        material: "MDF",
+        tematica: ["decoración", "navidad", "packs"],
+        imagenes: [
+            "img/opcionBolas1.jpg",
+            "img/opcionBolas2.jpg",
+            "img/opcionBolas3.jpg",
+            "img/opcionBolas4.jpg",
+            "img/opcionBolas5.jpg",
+            "img/opcionBolas6.jpg",
+            "img/opcionBolas7.jpg",
+            "img/opcionBolas8.jpg",
+            "img/opcionBolas9.jpg",
+            "img/opcionBolas10.jpg",
+            "img/opcionBolas11.jpg"
+        ]
+    },
+    {
+        id: 58,
+        titulo: "Llaveros infantiles para pintar (detalle cumpleaños y manualidades)",
+        precioUnidad: 3.00,
+        precioPack: "Pack 10 uds: 25,00€ (2,50€/ud) | Pack 20 uds: 46,00€ (2,30€/ud)",
+        descripcion: "Llaveros de madera cortados y grabados a láser con siluetas infantiles listas para que los peques den rienda suelta a su creatividad pintándolos con rotuladores acrílicos, témperas... Modelos disponibles: unicornio, criatura eléctrica, personajes K-pop/anime y más temáticas bajo consulta (se pueden pedir surtidos). Incluye anilla y cadenita metálica montadas para colgar directamente en la mochila o las llaves una vez terminados. El detalle original y económico perfecto para cumpleaños infantiles, comuniones, colegios o tardes de manualidades.",
+        material: "MDF",
+        tematica: ["llaveros", "eventos", "friki"],
+        imagenes: [
+            "img/llaveroUnicornio.jpeg",
+            "img/llaveroElectrico.jpeg",
+            "img/llaveroskpop.jpeg"
+        ]
     }
+    
     
 ];
