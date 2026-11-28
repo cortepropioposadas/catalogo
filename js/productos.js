@@ -769,10 +769,10 @@ const productos = [
         ]
     },
     {
-        id: ,
+        id: 59,
         titulo: "Llavero matrícula conmemorativa para eventos",
-        precioUnidad: 4.00,
-        precioPack: "Pack 25 uds: 87,50€ (3,50€/ud) | Pack 50 uds: 150,00€ (3,00€/ud)",
+        precioUnidad: 4.50,
+        precioPack: "Pack 25 uds: 100€ (4,00€/ud) | Pack 50 uds: 175,00€ (3,50€/ud)",
         descripcion: "Recuerdo original tipo matrícula de diseño propio, con nombres, fechas y motivo conmemorativo. Ideal como detalle para invitados. Incluye anilla y cadena metálica para colgar.",
         material: "MDF lacado en blanco",
         tematica: ["llaveros", "eventos"],
