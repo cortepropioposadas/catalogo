@@ -277,12 +277,13 @@ const productos = [
     {
         id: 22,
         titulo: "Llaveros con retrato personalizado",
-        precioUnidad: 0,
-        precioPack: "Desde 5.00€/unidad (dependiendo de los detalles de la imagen)",
-        descripcion: "Llavero de madera con retrato grabado a láser a partir de tu fotografía favorita. Un detalle sorprendente y único, ideal para regalar a los invitados de bautizos, comuniones o eventos especiales. Incluye la personalización con el nombre y la fecha.",
+        precioUnidad: 5.00,
+        precioPack: "Desde 5.00€/ud (según detalle de la foto) | Opción presentación con bolsita y tarjeta personalizada (+0,70€/ud) | Consultar packs eventos",
+        descripcion: "Llavero de madera con retrato grabado a láser a partir de tu fotografía favorita. Un detalle sorprendente y único, ideal para regalar a los invitados de bautizos, comuniones o eventos especiales. Incluye la personalización con el nombre y la fecha.(Nota: El precio base corresponde al llavero con su anilla; si los quieres listos para entregar con bolsita transparente y tarjeta diseñada a medida como en la cesta, consúltanos el pequeño suplemento de presentación).",
         material: "MDF lacado en blanco",
         tematica: ["llaveros", "eventos"],
         imagenes: [
+            "img/llaveroAlbayMarioEnvuelto.jpg",
             "img/llaveroscaras.jpg",
             "img/llaveroscaras1.jpg",
             "img/llaverosretrato.jpg"
@@ -773,7 +774,7 @@ const productos = [
         titulo: "Llavero matrícula conmemorativa para eventos",
         precioUnidad: 4.50,
         precioPack: "Pack 25 uds: 100€ (4,00€/ud) | Pack 50 uds: 175,00€ (3,50€/ud)",
-        descripcion: "Recuerdo original tipo matrícula de diseño propio, con nombres, fechas y motivo conmemorativo. Ideal como detalle para invitados. Incluye anilla y cadena metálica para colgar.",
+        descripcion: "Recuerdo original tipo matrícula de diseño propio, con nombres, fechas y motivo conmemorativo. Ideal como detalle para invitados en bodas, bodas de plata u oro... Incluye anilla y cadena metálica para colgar.",
         material: "MDF lacado en blanco",
         tematica: ["llaveros", "eventos"],
         imagenes: [
