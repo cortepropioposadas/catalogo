@@ -769,7 +769,7 @@ const productos = [
         ]
     },
     {
-        id: ,
+        id: 59,
         titulo: "Llavero matrícula conmemorativa para eventos",
         precioUnidad: 4.00,
         precioPack: "Pack 25 uds: 87,50€ (3,50€/ud) | Pack 50 uds: 150,00€ (3,00€/ud)",
