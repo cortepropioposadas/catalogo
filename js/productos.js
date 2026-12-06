@@ -779,8 +779,19 @@ const productos = [
         imagenes: [
             "img/llaveroBodasPlataJyA.jpg"
         ]
+    },
+    {
+        id: 3,
+        titulo: "Copa balón grabada",
+        precioUnidad: 0.00,
+        precioPack: "Consultar precio para cantidades",
+        descripcion: "Un regalo elegante y original para celebraciones, cumpleaños, bodas o eventos especiales. Grabada a láser en cristal con gran nivel de detalle. Opciones: Solo texto (14€/ud) | Imagen + nombre (18€/ud).",
+        material: "Cristal",
+        tematica: ["cristalería", "eventos"],
+        imagenes: [
+            "img/copaBalonEditada.jpg"
+        ]
     }
-    
     
 ];
 
