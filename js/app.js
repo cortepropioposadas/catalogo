@@ -267,6 +267,7 @@ function actualizarImagenModal() {
     if (actual.tipo === "video") {
         imagenModal.style.display = 'none';
         videoModal.style.display = 'block';
+        videoModal.muted = true;
         videoModal.src = actual.src;
         videoModal.play().catch(() => {});
     } else {
