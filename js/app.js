@@ -118,6 +118,51 @@ function mostrarProductos(listaProductos) {
         `;
         contenedor.innerHTML += tarjetaHTML;
     });
+
+    let elementosCarrusel = [];
+        if (Array.isArray(prod.imagenes)) {
+            prod.imagenes.forEach(src => elementosCarrusel.push({ tipo: "imagen", src }));
+        } else if (Array.isArray(prod.imagen)) {
+            prod.imagen.forEach(src => elementosCarrusel.push({ tipo: "imagen", src }));
+        } else if (prod.imagenes) {
+            elementosCarrusel.push({ tipo: "imagen", src: prod.imagenes });
+        } else if (prod.imagen) {
+            elementosCarrusel.push({ tipo: "imagen", src: prod.imagen });
+        }
+
+        if (Array.isArray(prod.videos)) {
+            prod.videos.forEach(src => elementosCarrusel.push({ tipo: "video", src }));
+        }
+
+        if (elementosCarrusel.length === 0) {
+            elementosCarrusel.push({
+                tipo: "imagen",
+                src: "https://via.placeholder.com/400x400/d9d9d9/1a1a1a?text=Sin+Foto"
+            });
+        }
+
+        let slidesHTML = elementosCarrusel.map((item, index) => {
+            if (item.tipo === "video") {
+                return `
+                    <div class="carousel-slide">
+                        <video src="${item.src}" muted loop playsinline preload="metadata" onclick="abrirModal(${prod.id}, ${index})" style="cursor: pointer;"></video>
+                    </div>
+                `;
+            }
+            return `
+                <div class="carousel-slide">
+                    <img src="${item.src}" alt="${prod.titulo}" loading="lazy" onclick="abrirModal(${prod.id}, ${index})" style="cursor: zoom-in;">
+                </div>
+            `;
+        }).join('');
+
+        let botonesHTML = '';
+        if (elementosCarrusel.length > 1) {
+            botonesHTML = `
+                <button class="carousel-btn prev" onclick="moverCarrusel(event, -1)">&#10094;</button>
+                <button class="carousel-btn next" onclick="moverCarrusel(event, 1)">&#10095;</button>
+            `;
+        }
 }
 
 function moverCarrusel(evento, direccion) {
@@ -166,62 +211,99 @@ function aplicarFiltros() {
 }
 
 // === FUNCIONES DEL MODAL CARRUSEL A PANTALLA COMPLETA ===
-let imagenesModalActuales = [];
+let elementosModalActuales = [];
 let indiceModalActual = 0;
 
 function abrirModal(productoId, indiceClicado) {
-    // 1. Encontrar qué producto ha tocado el cliente usando el ID
     const prod = productos.find(p => p.id === productoId);
-    
-    // 2. Cargar todas sus fotos en la memoria del modal
-    if (Array.isArray(prod.imagenes)) imagenesModalActuales = prod.imagenes;
-    else if (Array.isArray(prod.imagen)) imagenesModalActuales = prod.imagen;
-    else if (prod.imagenes) imagenesModalActuales = [prod.imagenes];
-    else if (prod.imagen) imagenesModalActuales = [prod.imagen];
-    else imagenesModalActuales = ["https://via.placeholder.com/400x400/d9d9d9/1a1a1a?text=Sin+Foto"];
+    elementosModalActuales = [];
 
-    // 3. Fijar en qué foto hizo clic y mostrarla
+    if (Array.isArray(prod.imagenes)) {
+        prod.imagenes.forEach(src => elementosModalActuales.push({ tipo: "imagen", src }));
+    } else if (Array.isArray(prod.imagen)) {
+        prod.imagen.forEach(src => elementosModalActuales.push({ tipo: "imagen", src }));
+    } else if (prod.imagenes) {
+        elementosModalActuales.push({ tipo: "imagen", src: prod.imagenes });
+    } else if (prod.imagen) {
+        elementosModalActuales.push({ tipo: "imagen", src: prod.imagen });
+    }
+
+    if (Array.isArray(prod.videos)) {
+        prod.videos.forEach(src => elementosModalActuales.push({ tipo: "video", src }));
+    }
+
+    if (elementosModalActuales.length === 0) {
+        elementosModalActuales.push({
+            tipo: "imagen",
+            src: "https://via.placeholder.com/400x400/d9d9d9/1a1a1a?text=Sin+Foto"
+        });
+    }
+
     indiceModalActual = indiceClicado;
     actualizarImagenModal();
 
-    // 4. Hacer visible la ventana gigante
     const modal = document.getElementById('image-modal');
     modal.classList.remove('modal-oculto');
     modal.classList.add('modal-visible');
 }
 
 function actualizarImagenModal() {
+    const modal = document.getElementById('image-modal');
     const imagenModal = document.getElementById('modal-img');
-    imagenModal.src = imagenesModalActuales[indiceModalActual];
-    
-    // Si el producto solo tiene 1 foto, ocultamos las flechas para que no confundan
-    const mostrarFlechas = imagenesModalActuales.length > 1 ? 'flex' : 'none';
+    let videoModal = document.getElementById('modal-video');
+
+    if (!videoModal) {
+        videoModal = document.createElement('video');
+        videoModal.id = 'modal-video';
+        videoModal.controls = true;
+        videoModal.loop = true;
+        videoModal.playsInline = true;
+        videoModal.onclick = (e) => e.stopPropagation();
+        imagenModal.insertAdjacentElement('afterend', videoModal);
+    }
+
+    const actual = elementosModalActuales[indiceModalActual];
+
+    if (actual.tipo === "video") {
+        imagenModal.style.display = 'none';
+        videoModal.style.display = 'block';
+        videoModal.src = actual.src;
+        videoModal.play().catch(() => {});
+    } else {
+        videoModal.pause();
+        videoModal.style.display = 'none';
+        imagenModal.style.display = 'block';
+        imagenModal.src = actual.src;
+    }
+
+    const mostrarFlechas = elementosModalActuales.length > 1 ? 'flex' : 'none';
     document.getElementById('modal-prev').style.display = mostrarFlechas;
     document.getElementById('modal-next').style.display = mostrarFlechas;
 }
 
 function cambiarImagenModal(direccion, event) {
-    // Evitar que el clic en la flecha cierre el fondo
-    event.stopPropagation(); 
-    
+    event.stopPropagation();
+
     indiceModalActual += direccion;
-    
-    // Hacer que el carrusel sea infinito (vuelve al inicio o al final)
-    if (indiceModalActual >= imagenesModalActuales.length) {
+
+    if (indiceModalActual >= elementosModalActuales.length) {
         indiceModalActual = 0;
     } else if (indiceModalActual < 0) {
-        indiceModalActual = imagenesModalActuales.length - 1;
+        indiceModalActual = elementosModalActuales.length - 1;
     }
-    
+
     actualizarImagenModal();
 }
 
 function cerrarModal() {
+    const videoModal = document.getElementById('modal-video');
+    if (videoModal) {
+        videoModal.pause();
+    }
     const modal = document.getElementById('image-modal');
     modal.classList.remove('modal-visible');
     modal.classList.add('modal-oculto');
 }
-
 // === FUNCIÓN PARA COPIAR TEXTO Y ABRIR INSTAGRAM ===
 function irAInstagram(boton, nombreProducto) {
     const mensaje = `¡Hola! Me interesa el producto: ${nombreProducto}. ¿Podéis darme más info?`;
