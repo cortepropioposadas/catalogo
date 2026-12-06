@@ -579,7 +579,8 @@ const productos = [
         material: "MDF lacado en blanco",
         tematica: ["navidad"],
         imagenes: [
-            "img/llavesPersonalizadas.jpeg"
+            "img/llavesPersonalizadas.jpeg",
+            "img/llavesNombres.jpeg"
         ]
     },
     {
@@ -777,7 +778,8 @@ const productos = [
         material: "MDF lacado en blanco",
         tematica: ["llaveros", "eventos"],
         imagenes: [
-            "img/llaveroBodasPlataJyA.jpg"
+            "img/llaveroBodasPlataJyA.jpg",
+            "img/llaverosBodaJuntos.jpeg"
         ]
     },
     {
@@ -789,7 +791,22 @@ const productos = [
         material: "Cristal",
         tematica: ["cristalería", "eventos"],
         imagenes: [
-            "img/copaBalonEditada.jpg"
+            "img/copaBalon1.jpeg",
+            "img/copaBalonEditada.jpg",
+            "img/copaBalonEditada2.jpg"
+        ]
+    },
+    {
+        id: 11,
+        titulo: "Pinzas para el pelo personalizadas",
+        precioUnidad: 3.50,
+        precioPack: "Pack de 3 uds: 9,00€",
+        descripcion: "Pinzas para el pelo cortadas y grabadas a láser con tus personajes favoritos, estilo chibi, K-pop, anime o el diseño que tú elijas. Ligeras, originales y perfectas para llevar en conjunto o regalar. ¡Ahorra llevándote el pack de 3!",
+        material: "MDF y pinza metálica",
+        tematica: ["friki", "eventos"],
+        imagenes: [
+            "img/pinzasKpop.jpg",
+            "img/pinzasKpop0.jpeg"
         ]
     }
     
@@ -797,6 +814,4 @@ const productos = [
 
 // === CONTROL DE IDs LIBRES ===
 // IDs disponibles para reutilizar en futuros productos sin alterar la numeración:
-// - ID 3  (abalorio mariposa agrupado en el ID 2)
-// - ID 11 (llavero evento circular agrupado en el ID 8)
 // Siguiente ID nuevo correlativo: 60
