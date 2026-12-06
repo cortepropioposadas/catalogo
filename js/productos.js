@@ -261,6 +261,9 @@ const productos = [
             "img/boligrafocomunion1.jpg",
             "img/boligrafocomunion2.jpg",
             "img/boligrafocomunion3.jpg"
+        ],
+        videos: [ 
+            "video/boliBoda.mp4"
         ]
     },
     {
@@ -712,6 +715,9 @@ const productos = [
         imagenes: [
             "img/regaloBodasPlata.jpeg",
             "img/regaloBodasPlataEnvuelto.jpeg"
+        ],
+        videos: [ 
+            "video/boliBoda.mp4"
         ]
     },
     {
