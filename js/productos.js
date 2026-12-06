@@ -106,7 +106,7 @@ const productos = [
             "img/nombre.jpg",
             "img/nombre1.jpg",
             "img/nombre2.jpg",
-            "img/nombre3.jpg",
+            "img/nombre3.jpg"
         ]
     },
     {
@@ -270,7 +270,7 @@ const productos = [
         id: 22,
         titulo: "Llaveros con retrato personalizado",
         precioUnidad: 5.00,
-        precioPack: "Desde 5.00€/ud (según detalle de la foto) | Opción presentación con bolsita y tarjeta personalizada (+0,70€/ud) | Consultar packs eventos",
+        precioPack: "Desde 5.00€/ud (según detalle de la foto) | Consultar packs eventos",
         descripcion: "Llavero de madera con retrato grabado a láser a partir de tu fotografía favorita. Un detalle sorprendente y único, ideal para regalar a los invitados de bautizos, comuniones o eventos especiales. Incluye la personalización con el nombre y la fecha.(Nota: El precio base corresponde al llavero con su anilla; si los quieres listos para entregar con bolsita transparente y tarjeta diseñada a medida como en la cesta, consúltanos el pequeño suplemento de presentación).",
         material: "MDF lacado en blanco",
         tematica: ["llaveros", "eventos"],
@@ -670,7 +670,7 @@ const productos = [
         titulo: "Bola navidad personalizada nombre con fondo",
         precioUnidad: 4.50,
         precioPack: "Consultar colores de fieltro disponibles y descuentos por cantidad",
-        descripcion: "Adorno navideño de madera calada con el nombre personalizado, detalle de copo de nieve y una trasera de fieltro rojo que aporta un contraste cálido y muy navideño. Incluye cordón listo para colgar en el árbol. Posibilidad de elegir otros colores de fieltro bajo disponibilidad. (Nota: La bolsita de yute de la imagen no está incluida; si es para regalo, puedes solicitar envoltorio especial bajo un pequeño suplemento). Diámetro: 9 cm.",
+        descripcion: "Adorno navideño de madera calada con el nombre personalizado, detalle de copo de nieve y una trasera de fieltro rojo que aporta un contraste cálido y muy navideño. Incluye cordón listo para colgar en el árbol. Posibilidad de elegir otros colores de fieltro bajo disponibilidad. Diámetro: 9 cm.",
         material: "MDF y fieltro",
         tematica: ["navidad"],
         imagenes: [
